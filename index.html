@@ -10,13 +10,13 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="The Flock Press home">
+    <div class="brand" aria-label="The Flock Press">
       <img class="brand-mark" src="assets/logo-round.png" alt="The Flock Press emblem: sheep gathered around a fire">
       <span class="brand-copy">
         <span class="brand-name">The Flock Press</span>
         <span class="brand-description">Independent graphic arts · bookbinding · publishing</span>
       </span>
-    </a>
+    </div>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#work">Work</a>
@@ -26,37 +26,68 @@
   </header>
 
   <main id="home">
-    <section class="intro">
-      <p class="eyebrow">A small independent workshop in Cork, Ireland</p>
-      <h1>Printed matter,<br><em>made with intention.</em></h1>
-      <p class="intro-text">The Flock Press is an independent graphic arts, bookbinding and publishing workshop. We make books and printed objects, combining traditional handwork with contemporary production.</p>
+    <section class="intro" aria-labelledby="home-title">
+      <div class="hero-slideshow" aria-hidden="true">
+        <img class="hero-slide is-active" src="assets/home-01.jpg" alt="">
+        <img class="hero-slide" src="assets/home-02.jpg" alt="">
+        <img class="hero-slide" src="assets/home-03.jpg" alt="">
+        <img class="hero-slide" src="assets/home-04.jpg" alt="">
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">A small independent workshop in Cork, Ireland</p>
+        <h1 id="home-title">Printed matter,<br><em>made with intention.</em></h1>
+        <p class="intro-text">The Flock Press is an independent graphic arts, bookbinding and publishing workshop. We make books and printed objects, combining traditional handwork with contemporary production.</p>
+      </div>
     </section>
 
     <section class="section" id="about">
-      <div class="section-heading"><span>01</span><h2>About</h2></div>
-      <p class="body-copy">A workshop devoted to the material life of printed things: paper, ink, binding, images and words. Based in Cork, Ireland.</p>
+      <div class="section-heading"><h2>About</h2></div>
+      <p class="body-copy">Our fire of ideas is always burning. It gathers the flock, as though the fire itself were the shepherd's light.</p>
     </section>
 
     <section class="section" id="work">
-      <div class="section-heading"><span>02</span><h2>Work</h2></div>
+      <div class="section-heading"><h2>Work</h2></div>
       <div class="work-grid">
-        <article><h3>Artists’ books</h3><p>Handmade books developed in collaboration with artists.</p></article>
-        <article><h3>Notebooks &amp; agendas</h3><p>Useful objects shaped by considered materials and original illustration.</p></article>
-        <article><h3>Editorial</h3><p>Independent publications, zines and books, from idea to finished object.</p></article>
-        <article><h3>Paper &amp; occasion</h3><p>Fine stationery, cards and bookbinding for special occasions.</p></article>
-        <article><h3>Experiments</h3><p>Explorations in print, materials, formats and the unexpected.</p></article>
+        <a class="work-card" href="artists-books.html">
+          <span class="work-copy">
+            <h3>Artists’ books</h3>
+            <span class="work-description">Handmade books developed in collaboration with artists.</span>
+          </span>
+          <img class="work-image" src="assets/work-01.jpg" alt="">
+        </a>
+        <a class="work-card" href="notebooks.html">
+          <span class="work-copy">
+            <h3>Notebooks &amp; agendas</h3>
+            <span class="work-description">Useful objects shaped by considered materials and original illustration.</span>
+          </span>
+          <img class="work-image" src="assets/work-02.jpg" alt="">
+        </a>
+        <a class="work-card" href="flock-library.html">
+          <span class="work-copy">
+            <h3>The Flock Library</h3>
+            <span class="work-description">Independent publications, zines and books, from idea to finished object.</span>
+          </span>
+          <img class="work-image" src="assets/work-03.jpg" alt="">
+        </a>
+        <a class="work-card" href="paper-and-occasion.html">
+          <span class="work-copy">
+            <h3>Paper &amp; occasion</h3>
+            <span class="work-description">Fine stationery, cards and bookbinding for special occasions.</span>
+          </span>
+          <img class="work-image" src="assets/work-04.jpg" alt="">
+        </a>
       </div>
     </section>
 
     <section class="section" id="editions">
-      <div class="section-heading"><span>03</span><h2>Editions</h2></div>
+      <div class="section-heading"><h2>Editions</h2></div>
       <p class="body-copy">A growing catalogue of books and printed objects.</p>
       <div id="product-list" class="product-list" aria-live="polite"></div>
       <noscript><p>JavaScript is required to display the catalogue.</p></noscript>
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="section-heading"><span>04</span><h2>Contact</h2></div>
+      <div class="section-heading"><h2>Contact</h2></div>
       <p class="body-copy">For collaborations, commissions and enquiries:</p>
       <p class="contact-note">Email and social links coming soon.</p>
     </section>
